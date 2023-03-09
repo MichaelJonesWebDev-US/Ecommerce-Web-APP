@@ -60,6 +60,10 @@ namespace SleekEcommerce.Migrations
                     b.Property<int>("Discount")
                         .HasColumnType("int");
 
+                    b.Property<string>("ImageLocation")
+                        .IsRequired()
+                        .HasColumnType("varchar(500)");
+
                     b.Property<int>("Quantity")
                         .HasColumnType("int");
 
